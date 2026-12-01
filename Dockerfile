@@ -1,4 +1,4 @@
-FROM astral/uv:0.13.6-alpine
+FROM astral/uv:0.13.10-alpine
 EXPOSE 8000
 VOLUME /data
 COPY . /app
