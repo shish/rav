@@ -28,7 +28,7 @@ def create_app(test_config=None):
     # Load config
 
     app = Flask(__name__, instance_path=os.path.abspath("./data"))
-    app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1)  # ty: ignore
+    app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1)
     if not os.path.exists("./data"):  # pragma: no cover
         os.makedirs("./data")
     if not os.path.exists("./data/secret.txt"):  # pragma: no cover
