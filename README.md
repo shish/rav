@@ -12,8 +12,5 @@ uv run flask --app rav2 --debug run
 
 Test:
 ```
-uv run ruff format
-uv run ruff check
 uv run pytest
-uv run ty check
 ```
