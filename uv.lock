@@ -379,6 +379,32 @@ wheels = [
 ]
 
 [[package]]
+name = "pytest-ruff"
+version = "0.6"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "pytest" },
+    { name = "ruff" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/31/cc/e276b3957b3ab34636595c28fa98b13703573ecb51e7022931dfaa1a4030/pytest_ruff-0.6.tar.gz", hash = "sha256:549f6a864e83d934bd768e8b20943a841143a6376b7f2ca765dab9ad00a074c3", size = 5931, upload-time = "2026-12-28T14:55:30.211Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/9a/02/1ee0ddaf32e48ee885dbeeac288cde757f318d40c832371cb252011f9a06/pytest_ruff-0.6-py3-none-any.whl", hash = "sha256:0e377d5c50a2181e1e15a2f68dd4992dcd13d59936756e348f0b214bbe3e8a39", size = 6364, upload-time = "2026-12-28T14:55:28.884Z" },
+]
+
+[[package]]
+name = "pytest-ty"
+version = "0.5.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "pytest" },
+    { name = "ty" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/0d/3a/d2e5030bb5e39122cbc040a97472227dd6c05f6e4dc4ea2f6f9634e66ec9/pytest_ty-0.5.0.tar.gz", hash = "sha256:b063ceef2c54355ce1e4e34974df2f4e217248ea322e19f45c1fc13725cc4463", size = 4783, upload-time = "2026-12-31T12:20:46.348Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/1b/90/43106e86ebb352d1ea4d1875320830e6c4f8e55fa7bcfc8d52a6f1c421d6/pytest_ty-0.5.0-py3-none-any.whl", hash = "sha256:98a0ecd403677999156b0bc494a2e1b04461fc0affa8dc01cba7fc0f8c0732d6", size = 5370, upload-time = "2026-12-31T12:20:45.715Z" },
+]
+
+[[package]]
 name = "rav2"
 version = "2.0.0"
 source = { virtual = "." }
@@ -393,6 +419,8 @@ dependencies = [
 [package.dev-dependencies]
 dev = [
     { name = "pytest-cov" },
+    { name = "pytest-ruff" },
+    { name = "pytest-ty" },
     { name = "ruff" },
     { name = "ty" },
     { name = "types-pillow" },
@@ -410,6 +438,8 @@ requires-dist = [
 [package.metadata.requires-dev]
 dev = [
     { name = "pytest-cov" },
+    { name = "pytest-ruff" },
+    { name = "pytest-ty" },
     { name = "ruff" },
     { name = "ty" },
     { name = "types-pillow" },
